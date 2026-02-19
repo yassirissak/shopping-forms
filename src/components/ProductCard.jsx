@@ -10,6 +10,7 @@ function ProductCard({ product, onRemove }) {
     >
       <h2 className={styles.title}>{product.name}</h2>
       <p className={styles.price}>{product.price}</p>
+      {product.category && <p className={styles.status}>Category: {product.category}</p>}
       <p className={styles.status}>{product.inStock ? 'In Stock' : 'Out of Stock'}</p>
       <Button
         variant="text"

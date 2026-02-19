@@ -1,9 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
 :root {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-  color: #111827;
-  background-color: #f1f5f9;
+  --bg-1: #f2f8ff;
+  --bg-2: #eef6f0;
+  --text-main: #102a43;
+  --text-soft: #486581;
+  --panel: rgba(255, 255, 255, 0.82);
+  --panel-border: rgba(255, 255, 255, 0.65);
+  --accent: #006d77;
+  --accent-strong: #005760;
+  --warning: #b42318;
 }
 
 * {
@@ -12,5 +18,15 @@
 
 body {
   margin: 0;
+  min-height: 100vh;
+  color: var(--text-main);
+  font-family: 'Manrope', 'Trebuchet MS', 'Segoe UI', sans-serif;
+  background:
+    radial-gradient(circle at 10% 20%, #c9f0ff 0%, transparent 30%),
+    radial-gradient(circle at 92% 8%, #d7ffe0 0%, transparent 28%),
+    linear-gradient(135deg, var(--bg-1), var(--bg-2));
+}
+
+#root {
   min-height: 100vh;
 }
